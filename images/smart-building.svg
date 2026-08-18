@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Prerje e nje ndertese me sistemet teknike te ndara sipas zonave">
+<title>Prerje teknike e nje ndertese inteligjente</title>
+
+<defs>
+  <linearGradient id="riser" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#876CFF"/>
+    <stop offset="100%" stop-color="#48D4E8"/>
+  </linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#19142A"/>
+    <stop offset="100%" stop-color="#100D18"/>
+  </linearGradient>
+  <radialGradient id="halo" cx="50%" cy="46%" r="52%">
+    <stop offset="0%" stop-color="#876CFF" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#876CFF" stop-opacity="0"/>
+  </radialGradient>
+</defs>
+
+<rect width="800" height="600" fill="url(#sky)"/>
+<rect width="800" height="600" fill="url(#halo)"/>
+
+<!-- plan grid -->
+<g stroke="#F4F1FF" stroke-opacity="0.05" stroke-width="1">
+  <path d="M40 0V600M88 0V600M136 0V600M184 0V600M232 0V600M280 0V600M328 0V600M376 0V600M424 0V600M472 0V600M520 0V600M568 0V600M616 0V600M664 0V600M712 0V600M760 0V600"/>
+  <path d="M0 40H800M0 88H800M0 136H800M0 184H800M0 232H800M0 280H800M0 328H800M0 376H800M0 424H800M0 472H800M0 520H800M0 568H800"/>
+</g>
+
+<!-- ground -->
+<path d="M60 520H740" stroke="#F4F1FF" stroke-opacity="0.22" stroke-width="1.5"/>
+<path d="M60 520 96 552H704L740 520" fill="#F4F1FF" fill-opacity="0.02" stroke="#F4F1FF" stroke-opacity="0.08"/>
+
+<!-- building shell -->
+<rect x="150" y="96" width="500" height="424" fill="#19142A" fill-opacity="0.85" stroke="#F4F1FF" stroke-opacity="0.20" stroke-width="1.5"/>
+<!-- parapet -->
+<path d="M136 96H664" stroke="#F4F1FF" stroke-opacity="0.28" stroke-width="2"/>
+
+<!-- floor slabs -->
+<g stroke="#F4F1FF" stroke-opacity="0.16" stroke-width="1.5">
+  <path d="M150 176H650M150 256H650M150 336H650M150 416H650"/>
+</g>
+
+<!-- vertical riser: the spine every system connects to -->
+<rect x="390" y="96" width="22" height="424" fill="#100D18" stroke="#F4F1FF" stroke-opacity="0.16"/>
+<path d="M401 110V506" stroke="url(#riser)" stroke-width="2.5" stroke-linecap="round"/>
+
+<!-- rooftop plant: AHU + solar -->
+<rect x="200" y="56" width="86" height="40" fill="#19142A" stroke="#48D4E8" stroke-opacity="0.5" stroke-width="1.4"/>
+<circle cx="223" cy="76" r="11" fill="none" stroke="#48D4E8" stroke-opacity="0.7" stroke-width="1.3"/>
+<path d="M223 65v22M212 76h22M215.2 68.2l15.6 15.6M230.8 68.2l-15.6 15.6" stroke="#48D4E8" stroke-opacity="0.45" stroke-width="1"/>
+<path d="M245 68h30M245 76h30M245 84h30" stroke="#F4F1FF" stroke-opacity="0.28" stroke-width="1.2"/>
+
+<g stroke="#876CFF" stroke-opacity="0.6" stroke-width="1.3" fill="none">
+  <path d="M470 96l24-30h74l-24 30z"/>
+  <path d="M488 96l24-30M506 96l24-30M524 96l24-30"/>
+</g>
+
+<!-- ============ FLOOR CONTENTS ============ -->
+
+<!-- Floor 5: offices, lighting zones -->
+<g>
+  <rect x="178" y="118" width="180" height="44" fill="#F4F1FF" fill-opacity="0.03" stroke="#F4F1FF" stroke-opacity="0.10"/>
+  <g stroke="#48D4E8" stroke-opacity="0.75" stroke-width="1.4">
+    <path d="M206 130h20M246 130h20M286 130h20M326 130h20"/>
+  </g>
+  <g fill="#48D4E8" fill-opacity="0.16">
+    <path d="M206 132l10 22h-20zM246 132l10 22h-20zM286 132l10 22h-20zM326 132l10 22h-20z"/>
+  </g>
+  <rect x="444" y="118" width="180" height="44" fill="#F4F1FF" fill-opacity="0.03" stroke="#F4F1FF" stroke-opacity="0.10"/>
+  <path d="M470 152h36v-20h-36zM520 152h36v-14h-36zM570 152h36v-24h-36z" fill="none" stroke="#F4F1FF" stroke-opacity="0.18"/>
+</g>
+
+<!-- Floor 4: HVAC distribution -->
+<g>
+  <path d="M178 196h190M432 196h192" stroke="#876CFF" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#876CFF" stroke-opacity="0.4" stroke-width="1.2">
+    <path d="M214 196v22M262 196v22M310 196v22M474 196v22M522 196v22M570 196v22"/>
+  </g>
+  <g fill="none" stroke="#F4F1FF" stroke-opacity="0.22" stroke-width="1.2">
+    <rect x="204" y="218" width="20" height="10"/><rect x="252" y="218" width="20" height="10"/>
+    <rect x="300" y="218" width="20" height="10"/><rect x="464" y="218" width="20" height="10"/>
+    <rect x="512" y="218" width="20" height="10"/><rect x="560" y="218" width="20" height="10"/>
+  </g>
+</g>
+
+<!-- Floor 3: sensors + presence -->
+<g>
+  <g fill="#48D4E8">
+    <circle cx="216" cy="276" r="3.2"/><circle cx="290" cy="276" r="3.2"/>
+    <circle cx="486" cy="276" r="3.2"/><circle cx="560" cy="276" r="3.2"/>
+  </g>
+  <g fill="none" stroke="#48D4E8" stroke-opacity="0.35" stroke-width="1.1">
+    <path d="M204 300a16 16 0 0 1 24 0M192 312a32 32 0 0 1 48 0"/>
+    <path d="M278 300a16 16 0 0 1 24 0M266 312a32 32 0 0 1 48 0"/>
+    <path d="M474 300a16 16 0 0 1 24 0M462 312a32 32 0 0 1 48 0"/>
+    <path d="M548 300a16 16 0 0 1 24 0M536 312a32 32 0 0 1 48 0"/>
+  </g>
+</g>
+
+<!-- Floor 2: blinds / shading on the facade -->
+<g>
+  <rect x="178" y="352" width="150" height="52" fill="none" stroke="#F4F1FF" stroke-opacity="0.16"/>
+  <g stroke="#876CFF" stroke-opacity="0.55" stroke-width="1.6">
+    <path d="M178 360h150M178 370h150M178 380h150"/>
+  </g>
+  <rect x="472" y="352" width="150" height="52" fill="none" stroke="#F4F1FF" stroke-opacity="0.16"/>
+  <g stroke="#876CFF" stroke-opacity="0.35" stroke-width="1.6">
+    <path d="M472 360h150"/>
+  </g>
+  <path d="M472 404h150" stroke="#48D4E8" stroke-opacity="0.35" stroke-width="1.2"/>
+</g>
+
+<!-- Floor 1: lobby, access control, meters -->
+<g>
+  <rect x="178" y="436" width="120" height="76" fill="#F4F1FF" fill-opacity="0.03" stroke="#F4F1FF" stroke-opacity="0.12"/>
+  <path d="M212 512v-42h20v42" fill="none" stroke="#F4F1FF" stroke-opacity="0.22"/>
+  <circle cx="256" cy="468" r="9" fill="none" stroke="#48D4E8" stroke-opacity="0.7" stroke-width="1.3"/>
+  <path d="M252.5 468l2.5 2.6 5-5.4" fill="none" stroke="#48D4E8" stroke-opacity="0.9" stroke-width="1.4"/>
+
+  <!-- energy meters -->
+  <g transform="translate(470 442)">
+    <rect width="154" height="70" fill="#100D18" stroke="#F4F1FF" stroke-opacity="0.14"/>
+    <g fill="#876CFF" fill-opacity="0.6">
+      <rect x="16" y="40" width="12" height="16"/><rect x="36" y="30" width="12" height="26"/>
+      <rect x="56" y="34" width="12" height="22"/><rect x="76" y="20" width="12" height="36"/>
+      <rect x="96" y="28" width="12" height="28"/><rect x="116" y="44" width="12" height="12"/>
+    </g>
+    <path d="M10 56h134" stroke="#F4F1FF" stroke-opacity="0.16"/>
+    <path d="M10 16h48" stroke="#48D4E8" stroke-opacity="0.6" stroke-width="1.6"/>
+  </g>
+</g>
+
+<!-- connections from each floor into the riser -->
+<g stroke="#F4F1FF" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="3 5">
+  <path d="M358 140H390M444 140H412"/>
+  <path d="M368 208H390M432 208H412"/>
+  <path d="M320 288H390M470 288H412"/>
+  <path d="M328 372H390M472 372H412"/>
+  <path d="M298 474H390M470 474H412"/>
+</g>
+
+<!-- riser nodes -->
+<g fill="#100D18" stroke="#876CFF" stroke-width="1.4">
+  <rect x="395" y="134" width="12" height="12" rx="1" transform="rotate(45 401 140)"/>
+  <rect x="395" y="202" width="12" height="12" rx="1" transform="rotate(45 401 208)"/>
+  <rect x="395" y="282" width="12" height="12" rx="1" transform="rotate(45 401 288)"/>
+  <rect x="395" y="366" width="12" height="12" rx="1" transform="rotate(45 401 372)"/>
+  <rect x="395" y="468" width="12" height="12" rx="1" transform="rotate(45 401 474)"/>
+</g>
+
+<!-- BMS callout -->
+<g transform="translate(614 250)">
+  <path d="M-202 40h180" stroke="#48D4E8" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2 4"/>
+  <rect x="-4" y="10" width="150" height="60" rx="8" fill="#19142A" stroke="#48D4E8" stroke-opacity="0.55" stroke-width="1.3"/>
+  <text x="14" y="36" fill="#F4F1FF" font-family="monospace" font-size="13" letter-spacing="1.6">BMS</text>
+  <text x="14" y="56" fill="#F4F1FF" fill-opacity="0.5" font-family="monospace" font-size="9.5" letter-spacing="1.2">KONTROLL QENDROR</text>
+  <circle cx="130" cy="26" r="3.4" fill="#48D4E8"/>
+</g>
+
+<!-- zone labels -->
+<g fill="#F4F1FF" fill-opacity="0.4" font-family="monospace" font-size="9.5" letter-spacing="1.6">
+  <text x="60" y="144">NDRIÇIM</text>
+  <text x="60" y="212">HVAC</text>
+  <text x="60" y="292">SENSORË</text>
+  <text x="60" y="376">HIJËZIM</text>
+  <text x="60" y="478">QASJE</text>
+</g>
+<g stroke="#F4F1FF" stroke-opacity="0.12" stroke-width="1">
+  <path d="M60 152h84M60 220h84M60 300h84M60 384h84M60 486h84"/>
+</g>
+</svg>
