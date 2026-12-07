@@ -247,11 +247,8 @@ window.ZGI18N && ZGI18N.add({
     "Pamje e dhomës": "Room view",
     "në orën": "at",
     "Emri dhe mbiemri": "Full name",
-    "EMRI MBIEMRI": "FULL NAME",
     "Numri i telefonit": "Phone number",
-    "p.sh. 049 123 456": "e.g. 049 123 456",
     "Email (opsional)": "Email (optional)",
-    "emri@gmail.com": "name@gmail.com",
     "Lloji i objektit": "Building type",
     "Zgjidhni një opsion": "Select an option",
     "Në cilën fazë jeni?": "What stage are you at?",
@@ -280,6 +277,15 @@ window.ZGI18N && ZGI18N.add({
     "Shënim": "Note",
     "Kërkoni pronë? Vizitoni Zone Real Estate": "Looking for property? Visit Zone Real Estate",
     "Të gjitha të drejtat e rezervuara.": "All rights reserved."
+  },
+  /* Form hints. A hint can share its label's Albanian words yet need
+     other English (label "Full name", hint "First and last name"),
+     so the hints are listed here for the placeholder only. */
+  attributes: {
+    placeholder: {
+      "Emri dhe mbiemri": "First and last name",
+      "emri@kompania.com": "name@company.com"
+    }
   },
   /* Text the page composes while it runs (numbers, counts) */
   patterns: [

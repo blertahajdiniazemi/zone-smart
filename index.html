@@ -326,7 +326,7 @@
       <form class="form reveal" data-delay="1" id="quoteForm" novalidate>
         <div class="form__row">
           <div class="field-group">
-            <label class="label" for="fName" id="lName"></label>
+            <label class="label" for="fName"><span id="lName"></span> <span>*</span></label>
             <input class="input" id="fName" name="name" type="text" autocomplete="name">
             <p class="err" id="eName" role="alert"></p>
           </div>
@@ -413,7 +413,9 @@
 </footer>
 
 <script src="content.js"></script>
-<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_SMART);</script>
+<!-- Form hints (formNamePh, formPhonePh, formEmailPh) are left in Albanian
+     here and translated on the page, where the placeholder dictionary applies. -->
+<script>window.ZGI18N && ZGI18N.localizeData(window.ZONE_SMART, { skip: ["formNamePh", "formPhonePh", "formEmailPh"] });</script>
 <script src="script.js"></script>
 <script src="systems.js"></script>
 <script src="zg/zg-nav.js" data-company="smart"></script>
