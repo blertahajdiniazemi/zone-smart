@@ -290,3 +290,15 @@ wiring is still correct when the layout reflows from six columns to
 two on a phone. If you add or remove a node in `INTEGRATION.sources`
 or `.outputs`, the diagram rewires itself — you do not need to touch
 any coordinates.
+
+## Languages (SQ / EN) and Zone Group navigation
+
+Albanian stays the default; English is built in and needs no setup, service or build step.
+
+- **Switching:** the SQ / EN switch sits in the Zone Group bar at the top of the page and in the group band at the bottom. The English page can also be opened directly: `https://smart.zonegroup-ks.com/?lang=en`.
+- **Remembered everywhere:** the choice is kept in the address (`?lang=en`), in a cookie shared by every `*.zonegroup-ks.com` site, and in localStorage. Every link to another Zone Group website carries the language, so visitors continue in the same language from site to site.
+- **Zone Group bar:** the bar above the site header links back to the main website and opens a panel with all 14 companies by field; this company is marked "You are here".
+- **`i18n/en.js`** is this site's English dictionary (exact Albanian text → English). When you change or add Albanian text in the HTML or content files, update the same sentence there; any text not listed stays in Albanian on the English page.
+- **`images/en/`** holds the English copies of the illustrations that contain text; the English page swaps them in automatically.
+- **Form messages** (the email or WhatsApp text the form prepares) are written in the visitor's language.
+- **`zg/`** holds the shared Zone Group files (`zg-i18n.js` language engine, `zg-nav.js` group bar and company panel, `zg.css`). They are identical in all 15 repositories; if you ever change them, copy the same files to every repository.
